@@ -1,0 +1,1 @@
+ERRO: operador aritmetico exige operandos do tipo int na linha 5

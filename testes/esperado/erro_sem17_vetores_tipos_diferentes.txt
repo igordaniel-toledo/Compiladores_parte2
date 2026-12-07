@@ -1,0 +1,1 @@
+ERRO: tipos incompativeis na atribuicao a 'v' na linha 4

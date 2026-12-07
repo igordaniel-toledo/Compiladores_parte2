@@ -1,0 +1,1 @@
+ERRO: nome ja declarado neste escopo 'x' na linha 2

@@ -1,0 +1,1 @@
+ERRO: indice de vetor deve ser do tipo int em 'v' na linha 5

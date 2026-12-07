@@ -1,0 +1,1 @@
+ERRO: escreva exige expressao do tipo int ou car na linha 4

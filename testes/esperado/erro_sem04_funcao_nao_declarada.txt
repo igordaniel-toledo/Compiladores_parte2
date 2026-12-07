@@ -1,0 +1,1 @@
+ERRO: funcao nao declarada 'dobro' na linha 4

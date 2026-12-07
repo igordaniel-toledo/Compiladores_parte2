@@ -1,0 +1,1 @@
+ERRO: variavel nao declarada 'interna' na linha 12

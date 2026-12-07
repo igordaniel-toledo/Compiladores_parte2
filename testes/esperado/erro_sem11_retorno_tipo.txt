@@ -1,0 +1,1 @@
+ERRO: tipo retornado diferente do tipo da funcao 'letra' na linha 4

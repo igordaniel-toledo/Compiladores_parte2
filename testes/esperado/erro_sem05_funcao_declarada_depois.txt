@@ -1,0 +1,1 @@
+ERRO: funcao nao declarada 'segunda' na linha 4

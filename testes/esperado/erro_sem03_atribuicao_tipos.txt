@@ -1,0 +1,1 @@
+ERRO: tipos incompativeis na atribuicao a 'c' na linha 5

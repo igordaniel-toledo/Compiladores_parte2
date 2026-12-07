@@ -1,0 +1,4 @@
+total = 35
+contador = 3
+retorno = 35
+abb

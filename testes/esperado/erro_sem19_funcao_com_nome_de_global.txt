@@ -1,0 +1,1 @@
+ERRO: nome ja declarado neste escopo 'total' na linha 3

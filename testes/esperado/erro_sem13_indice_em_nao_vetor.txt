@@ -1,0 +1,1 @@
+ERRO: indice usado em nome que nao e vetor 'x' na linha 4

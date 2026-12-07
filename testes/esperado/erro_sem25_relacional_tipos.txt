@@ -1,0 +1,1 @@
+ERRO: operador relacional exige operandos do mesmo tipo na linha 5
